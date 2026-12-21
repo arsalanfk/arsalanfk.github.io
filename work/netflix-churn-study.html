@@ -18,38 +18,43 @@
 <meta property="og:image" content="https://arsalanfakhraei.ca/assets/img/netflix-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23c8a951'%3EAF%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/css/site.css?v=20261221">
+<link rel="stylesheet" href="/css/site.css?v=20261221b">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v=20261010" defer></script>
 <script src="/assets/js/plotly-2.35.2.min.js"></script>
 <script src="/assets/js/charts.js?v=20261109"></script>
 </head>
 <body>
-<header class="nav"><div class="nav-in"><a class="brand" href="/">Arsalan Fakhraei</a><nav class="links" aria-label="Main"><a href="/#work">Work</a><a href="/work/trading-system.html">Trading</a><a href="/#analytics" class="active">Analytics</a><a href="/#about">About</a></nav><a class="nav-cta" href="/assets/pdf/Arsalan_Fakhraei_Resume.pdf" target="_blank">Resume</a><button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+<header class="nav"><div class="nav-in"><a class="brand" href="/">Arsalan Fakhraei</a><nav class="links" aria-label="Main"><a href="/work/">Work</a><a href="/work/trading-system.html">Trading</a><a href="/analytics/" class="active">Analytics</a><a href="/about/">About</a><a href="/assets/pdf/Arsalan_Fakhraei_Resume.pdf" target="_blank">Resume</a></nav><a class="nav-cta" href="/contact/">Contact</a><button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
 <main class="wrap">
-<div class="page-title"><div class="kicker">Market research · COMM 365 · R · April 2026</div>
+<div class="page-title"><a class="crumb" href="/analytics/">Analytics</a><div class="kicker">Market research · COMM 365 · R · April 2026</div>
 <h1>Why people cancel Netflix</h1>
-<p class="lead">This was a team survey project on subscriber churn. Our team designed the questionnaire and collected responses through Qualtrics, and I conducted the statistical analysis in R and presented the results. The findings show that the paid-sharing policy has a stronger effect on cancellation than the recommendation algorithm.</p></div>
+<p class="lead">This was a team survey project on subscriber churn. Our team designed the questionnaire and collected responses through Qualtrics, and I conducted the statistical analysis in R and presented the results.</p>
+<p class="lead">The findings show that the paid-sharing policy has a stronger effect on cancellation than the recommendation algorithm.</p></div>
 
 <div class="facts"><div><b>44</b><span>Complete responses</span></div><div><b>0.66</b><span>R² of the full model</span></div><div><b>r = 0.47</b><span>Strongest single driver</span></div><div><b>7.4 / 10</b><span>Average willingness to switch</span></div></div>
 
 <h2>Research question</h2>
-<p>Netflix faces three issues at the same time: complaints about its recommendation feed, new fees for password sharing, and increasing competition. The goal of the study was to find out which of these has the greatest effect on a subscriber's decision to cancel. Each question used a 0 to 10 scale, and the outcome variable was the likelihood of cancelling or downgrading within the next six months.</p>
+<p>Netflix faces three issues at the same time: complaints about its recommendation feed, new fees for password sharing, and increasing competition. The goal of the study was to find out which of these has the greatest effect on a subscriber's decision to cancel.</p>
+<p>Each question used a 0 to 10 scale, and the outcome variable was the likelihood of cancelling or downgrading within the next six months.</p>
 
 <h2>Drivers of cancellation</h2>
 <p>I tested each item against cancellation intent using a Pearson correlation. Five of the ten items were significant at the 5% level. Feeling overwhelmed by choice or seeing repetitive titles had no significant effect on its own, while watching less because of that fatigue did.</p>
 <figure class="chart"><div id="nf-cor" style="height:420px"></div><figcaption>Pearson correlation with cancellation intent (0–10). Solid bars are significant at p &lt; 0.05 and pale bars are not. Hover for r, p and sample size.</figcaption></figure>
 
 <h2>Subscriber attitudes</h2>
-<p>I used one-sample t-tests against the scale midpoint of 5. Respondents rated the fairness of the paid-sharing policy at 3.0, well below neutral (p &lt; 0.0001), and reported that it reduced their trust in Netflix. Willingness to switch to another service averaged 7.4. Live sports and events, an area Netflix has been expanding, scored below the midpoint.</p>
+<p>I used one-sample t-tests against the scale midpoint of 5. Respondents rated the fairness of the paid-sharing policy at 3.0, well below neutral (p &lt; 0.0001), and reported that it reduced their trust in Netflix.</p>
+<p>Willingness to switch to another service averaged 7.4. Live sports and events, an area Netflix has been expanding, scored below the midpoint.</p>
 <figure class="chart"><div id="nf-means" style="height:330px"></div><figcaption>Mean score for each item, with the neutral midpoint of 5 marked. Hover for the one-sided t-test p-value.</figcaption></figure>
 
 <h2>Preferred recommendation layout</h2>
-<p>Respondents ranked five recommendation layouts from best to worst. Model 2 was the clear preference, with a mean rank of 2.0, and 52% of respondents ranked it first. A Friedman test confirmed that the rankings were not random (p &lt; 0.0001), which suggests that the layout is worth testing as a way to reduce recommendation fatigue.</p>
+<p>Respondents ranked five recommendation layouts from best to worst. Model 2 was the clear preference, with a mean rank of 2.0, and 52% of respondents ranked it first.</p>
+<p>A Friedman test confirmed that the rankings were not random (p &lt; 0.0001), which suggests that the layout is worth testing as a way to reduce recommendation fatigue.</p>
 <figure class="chart"><div id="nf-rank" style="height:300px"></div><figcaption>Mean rank of each layout (1 = best) and the share of respondents who ranked it first. 46 respondents completed the ranking.</figcaption></figure>
 
 <h2>Full model</h2>
-<p>A multiple regression using all items to predict cancellation intent explains 66% of the variance (adjusted R² of 0.56, n = 44). Five predictors are significant: the influence of paid sharing on the subscriber's plan, perceived fairness of the policy, willingness to switch, perceived quality compared with competitors, and reduced viewing due to fatigue. Paid sharing has the largest coefficient.</p>
+<p>A multiple regression using all items to predict cancellation intent explains 66% of the variance (adjusted R² of 0.56, n = 44).</p>
+<p>Five predictors are significant: the influence of paid sharing on the subscriber's plan, perceived fairness of the policy, willingness to switch, perceived quality compared with competitors, and reduced viewing due to fatigue. Paid sharing has the largest coefficient.</p>
 <p class="note">Limitations: the study used a convenience sample of 44 people, so the results indicate what should be tested further rather than the views of all subscribers. Because the regression includes ten predictors on 44 observations, I relied on the adjusted R² and the individual correlations rather than on the headline R² alone.</p>
 
 <h2>Tools</h2>

@@ -18,16 +18,16 @@
 <meta property="og:image" content="https://arsalanfakhraei.ca/assets/img/dmm-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23c8a951'%3EAF%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/css/site.css?v=20261221">
+<link rel="stylesheet" href="/css/site.css?v=20261221b">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v=20261010" defer></script>
 <script src="/assets/js/plotly-2.35.2.min.js"></script>
 <script src="/assets/js/charts.js?v=20261109"></script>
 </head>
 <body>
-<header class="nav"><div class="nav-in"><a class="brand" href="/">Arsalan Fakhraei</a><nav class="links" aria-label="Main"><a href="/#work">Work</a><a href="/work/trading-system.html" class="active">Trading</a><a href="/#analytics">Analytics</a><a href="/#about">About</a></nav><a class="nav-cta" href="/assets/pdf/Arsalan_Fakhraei_Resume.pdf" target="_blank">Resume</a><button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+<header class="nav"><div class="nav-in"><a class="brand" href="/">Arsalan Fakhraei</a><nav class="links" aria-label="Main"><a href="/work/">Work</a><a href="/work/trading-system.html" class="active" aria-current="page">Trading</a><a href="/analytics/">Analytics</a><a href="/about/">About</a><a href="/assets/pdf/Arsalan_Fakhraei_Resume.pdf" target="_blank">Resume</a></nav><a class="nav-cta" href="/contact/">Contact</a><button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
 <main class="wrap">
-<div class="page-title"><div class="kicker">Trading · February 2025 – present</div>
+<div class="page-title"><a class="crumb" href="/work/">Work</a><div class="kicker">Trading · February 2025 – present</div>
 <h1>Trading and daily report</h1>
 <p class="lead">I trade a personal account at Interactive Brokers that has held up to about US$87K in capital. This page covers the daily market report I build to follow the market and my positions, and the account's results for the past twelve months, including the losses.</p></div>
 
@@ -48,15 +48,18 @@
 <h2>2. Results</h2>
 <p>The figures below are from my Interactive Brokers statement for all accounts combined, from September 22, 2025 to September 21, 2026. Amounts are in US dollars.</p>
 <div class="facts"><div><b>~$87K</b><span>Peak capital, after transferring a second brokerage account in March 2026</span></div><div><b>$50.8K</b><span>Net assets today, after $30.7K in withdrawals</span></div><div><b>−12.5%</b><span>Time-weighted return over 12 months</span></div><div><b>16 of 25</b><span>Tickers traded at a profit</span></div></div>
-<p>Most positions were profitable. TSM was the best performer at +$4.2K, and selling call options on TQQQ and NVDX generated consistent premium income. However, two positions outweighed these gains. IBX and QBTX are 2x daily leveraged ETFs on single stocks, and together they lost $14.7K in realized and unrealized value, which is more than the +$8.7K earned by the other 23 tickers combined. The net result for the year was −$6.0K on a mark-to-market basis, after $312 in commissions.</p>
+<p>Most positions were profitable. TSM was the best performer at +$4.2K, and selling call options on TQQQ and NVDX generated consistent premium income. However, two positions outweighed these gains.</p>
+<p>IBX and QBTX are 2x daily leveraged ETFs on single stocks, and together they lost $14.7K in realized and unrealized value, which is more than the +$8.7K earned by the other 23 tickers combined. The net result for the year was −$6.0K on a mark-to-market basis, after $312 in commissions.</p>
 <figure class="chart"><div id="pnl" style="height:720px"></div><figcaption>Mark-to-market profit and loss by ticker, with options grouped under their underlying security. Open positions are included. Hover over a bar for the exact figure.</figcaption></figure>
 <p>Seven of these stocks (TSM, APH, ASML, COST, IDXX, GOOGL and AMZN) came into the account with the March 2026 transfer, so the statement counts only their gains after that date. Measured from my original purchase price, their returns are shown below.</p>
 <figure class="chart"><div id="since" style="height:360px"></div><figcaption>Return from original purchase price to September 21, 2026. Hover over a bar for the exact figure.</figcaption></figure>
 <p>The main lesson is that a daily-reset leveraged ETF on a single company carries two risks, the direction of the stock and the path it takes, and both work against the holder in a drawdown.</p>
-<p><b>QBTX.</b> QBTX is a long-term conviction position. I have been adding to it on price weakness to lower my average cost, and as of the September 2026 statement it represents about half of the account. I plan to hold it through December based on my view that QBTS will recover, and the outcome of this decision will be reported in the next statement.</p>
+<p><b>QBTX.</b> QBTX is a long-term conviction position. I have been adding to it on price weakness to lower my average cost, and as of the September 2026 statement it represents about half of the account.</p>
+<p>I plan to hold it through December based on my view that QBTS will recover, and the outcome of this decision will be reported in the next statement.</p>
 
 <h2>3. How it was built</h2>
-<p>The report is written in Python with python-docx, options analytics and charting libraries, and the code was developed with the help of AI tools. I wrote the report specification, decide what it tracks, and review every issue before making any decision on the account. All trading decisions are my own.</p>
+<p>The report is written in Python with python-docx, options analytics and charting libraries, and the code was developed with the help of AI tools.</p>
+<p>I wrote the report specification, decide what it tracks, and review every issue before making any decision on the account. All trading decisions are my own.</p>
 <p class="note">These are personal account notes, not investment advice. All figures are taken from the broker statement.</p>
 
 <script>
