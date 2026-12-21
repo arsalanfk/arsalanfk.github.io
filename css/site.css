@@ -267,15 +267,15 @@ main.wrap+footer,main+footer{margin-top:110px}
 .crp-card{display:block;background:linear-gradient(180deg,var(--navy-deep),var(--navy));border-radius:18px;padding:30px 28px;color:#fff;box-shadow:0 30px 60px -30px rgba(11,22,48,.55);transition:transform .45s var(--ease)}
 .crp-card:hover{text-decoration:none;transform:translateY(-4px)}
 .crp-title{font-family:"Source Serif 4",Georgia,serif;font-size:1.3rem;margin-bottom:18px;color:#fff}
-.crp-scale{display:flex;gap:3px;border-radius:10px;overflow:hidden}
-.crp-scale div{padding:14px 8px;min-width:0;color:#fff;text-align:center}
-.crp-scale b{display:block;font-size:.86rem;font-weight:700;line-height:1.2;overflow-wrap:anywhere}
+.crp-scale{display:grid;grid-template-columns:35fr 20fr 15fr 15fr 15fr;gap:3px;border-radius:10px;overflow:hidden}
+.crp-scale div{padding:14px 6px;color:#fff;text-align:center}
+.crp-scale b{display:block;font-size:.84rem;font-weight:700;line-height:1.2;white-space:nowrap}
 .crp-scale span{display:block;font-size:.74rem;opacity:.9;margin-top:3px}
 .crp-reports{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
 .crp-reports div{border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px}
 .crp-reports b{display:block;color:var(--gold);font-size:.98rem}
 .crp-reports span{display:block;color:var(--on-navy-2);font-size:.85rem}
-@media (max-width:720px){.crp-card{padding:22px 16px}.crp-scale{gap:2px}.crp-scale div{padding:12px 1px}.crp-scale b{font-size:.6rem;overflow-wrap:normal;letter-spacing:-.01em}.crp-scale span{font-size:.58rem}.crp-reports{grid-template-columns:1fr}}
+@media (max-width:720px){.crp-card{padding:22px 16px}.crp-scale{gap:2px}.crp-scale div{padding:12px 2px}.crp-scale b{font-size:.62rem;letter-spacing:-.01em}.crp-scale span{font-size:.58rem}.crp-reports{grid-template-columns:1fr}}
 .crp-card.static{margin:22px 0 8px;max-width:760px;padding:22px}
 .crp-card.static:hover{transform:none}
 .crp-embed{margin:22px 0 34px;border-radius:var(--r);overflow:hidden;background:#0b1630;box-shadow:0 0 0 1px rgba(20,33,61,.12),0 26px 50px -36px rgba(11,22,48,.6)}
@@ -286,3 +286,5 @@ main.wrap+footer,main+footer{margin-top:110px}
 .crp-tabs button.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .crp-embed iframe{display:block;width:100%;height:760px;border:0;background:#0b1630}
 @media (max-width:720px){.crp-embed iframe{height:620px}}
+.notfound{min-height:64vh}
+.notfound .btns{margin-top:24px}
