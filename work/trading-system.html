@@ -29,19 +29,20 @@
 <main class="wrap">
 <div class="page-title"><a class="crumb" href="/work/">Work</a><div class="kicker">Trading · February 2025 – present</div>
 <h1>Trading and daily report</h1>
-<p class="lead">I trade a personal account at Interactive Brokers that has held up to about US$87K in capital. This page covers the daily market report I build to follow the market and my positions, and the account's results for the past twelve months, including the losses.</p></div>
+<p class="lead">I trade a personal account at Interactive Brokers that has held up to about US$87K in capital. This page covers the daily market report I built to follow the market and my positions, and the account's results for the past twelve months, including the losses.</p></div>
 
 <h2>1. The daily report</h2>
-<p>A Python program runs every trading morning and produces a six-page briefing on the market and the stocks I follow. The first page can be read in a few minutes, and the detail follows on the later pages.</p>
+<p>From April 30 to November 6, 2026, a Python program ran every trading morning and produced a six-page briefing on the market and the stocks I follow. The first page could be read in a few minutes, and the detail followed on the later pages.</p>
+<p>The issue of November 6, 2026 was the last one in this format. Since then, I have published my market reports on <a href="/work/chartroompro.html">ChartroomPro</a>.</p>
 <ul class="list">
-<li><b>What moved and why:</b> the day's main drivers, such as rates, economic data and company news, each with its source and the watchlist names it affects, alongside the S&amp;P 500, VIX, modeled dealer gamma, oil and the 10-year yield.</li>
+<li><b>What moved and why:</b> the day's main drivers, such as rates, economic data and company news, each with its source and the watchlist names it affected, alongside the S&amp;P 500, VIX, modeled dealer gamma, oil and the 10-year yield.</li>
 <li><b>Watchlist trend and levels:</b> 15 stocks and funds, each classified by trend from settled closes (price against its 50-day and 200-day averages), with the nearest support and resistance and relative strength against QQQ over 60 sessions, followed by related names and comparables.</li>
 <li><b>News, macro and calendar:</b> company news with its read-through to the industry, macro and geopolitical topics, and a seven-session calendar of data releases and earnings, with dates checked against the publisher.</li>
-<li><b>Fragility meter:</b> eight indicators (breadth, dealer gamma, volatility term structure, skew, event density, concentration, credit spreads and cross-asset stress) scored red, amber or green. The report tracks the meter's own record, and because most red readings so far have been false alarms, it is read as a measure of vulnerability rather than a forecast.</li>
-<li><b>Levels and movers:</b> an SPY level ladder and options metrics modeled from open interest, and the morning's largest movers with their catalysts. Each mover is logged and its outcome is recorded in the following sessions.</li>
+<li><b>Fragility meter:</b> eight indicators (breadth, dealer gamma, volatility term structure, skew, event density, concentration, credit spreads and cross-asset stress) scored red, amber or green. The report tracked the meter's own record, and because most red readings were false alarms, it was read as a measure of vulnerability rather than a forecast.</li>
+<li><b>Levels and movers:</b> an SPY level ladder and options metrics modeled from open interest, and the morning's largest movers with their catalysts. Each mover was logged and its outcome was recorded in the following sessions.</li>
 </ul>
-<div class="facts"><div><b>100+</b><span>Issues since April 30, 2026</span></div><div><b>15</b><span>Watchlist names</span></div><div><b>8</b><span>Fragility indicators</span></div><div><b>7 sessions</b><span>Forward calendar</span></div></div>
-<p><a class="btn primary" href="/assets/pdf/Daily_Market_Briefing_Sample_Nov2026.pdf" target="_blank">Sample issue: November 6, 2026</a></p>
+<div class="facts"><div><b>100+</b><span>Issues from April 30 to November 6, 2026</span></div><div><b>15</b><span>Watchlist names</span></div><div><b>8</b><span>Fragility indicators</span></div><div><b>7 sessions</b><span>Forward calendar</span></div></div>
+<p><a class="btn primary" href="/assets/pdf/Daily_Market_Briefing_Sample_Nov2026.pdf" target="_blank">Final issue: November 6, 2026</a></p>
 <div class="figs"><figure><img src="/assets/img/dmm-cover.jpg" alt="Daily market briefing, page one"><figcaption>Page one: summary, what moved and why, the next 24 to 48 hours and the start of the watchlist.</figcaption></figure>
 <figure><img src="/assets/img/dmm-p2.jpg" alt="Daily market briefing, calendar and fragility meter" onerror="this.parentElement.style.display='none'"><figcaption>Page four: macro and geopolitics, the seven-session calendar and the fragility meter.</figcaption></figure></div>
 
@@ -58,8 +59,8 @@
 <p>I plan to hold it through December based on my view that QBTS will recover, and the outcome of this decision will be reported in the next statement.</p>
 
 <h2>3. How it was built</h2>
-<p>The report is written in Python with python-docx, options analytics and charting libraries, and the code was developed with the help of AI tools.</p>
-<p>I wrote the report specification, decide what it tracks, and review every issue before making any decision on the account. All trading decisions are my own.</p>
+<p>The report was written in Python with python-docx, options analytics and charting libraries, and the code was developed with the help of AI tools.</p>
+<p>I wrote the report specification, decided what it tracked, and reviewed every issue before making any decision on the account. All trading decisions are my own.</p>
 <p class="note">These are personal account notes, not investment advice. All figures are taken from the broker statement.</p>
 
 <script>
