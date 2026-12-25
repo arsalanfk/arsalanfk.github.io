@@ -11,7 +11,7 @@ Portfolio site of Arsalan Fakhraei. It is a static site with no build step: ever
 - `css/site.css`: all styles
 - `assets/js/`: scroll animations (`site.js`), chart helpers (`charts.js`) and Plotly
 - `assets/img/`, `assets/video/`: images and silent video clips, including `share-arsalan-fakhraei.jpg`, the image shown in link previews
-- `assets/pdf/`: resume, Intact Financial pitch deck and the sample daily report
+- `assets/pdf/`: resume, Intact Financial pitch deck and the final issue of the daily report (November 6, 2026)
 - `404.html`: page shown for addresses that do not exist
 - `sitemap.xml`, `robots.txt`: for search engines
 - `CNAME`: tells GitHub Pages the custom domain
